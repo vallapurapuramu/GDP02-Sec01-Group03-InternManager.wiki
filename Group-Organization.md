@@ -6,4 +6,4 @@ Sonic Solutions is a software solutions company based in Maryville, Missouri. We
 |[Ramu Vallapurapu]() |
 | [Akhil Kasuvojula]() |
 | [Venkatesh Vemula]() |
-| [Anusha Kangala]() |
+| [Anusha Kanagala]() |
