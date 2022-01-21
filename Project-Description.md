@@ -1,1 +1,1 @@
-The objective is to develop a Web Application that looks good on any device. The application is an InternManager for students, which offers students an easy way to access and also saves time. Students can apply for Internships and can get approvals from respective faculty.
+**The objective is to develop a Web Application that looks good on any device. The application is an InternManager for students, which offers students an easy way to access and also saves time. Students can apply for Internships and can get approvals from respective faculty.**
