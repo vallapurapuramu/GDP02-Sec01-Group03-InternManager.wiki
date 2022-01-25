@@ -1,5 +1,5 @@
 ### Monday, January 24, 2022
-I started learning Vue Js and Java.
+- I started learning Vue Js and Java.
 
 ### Monday, January 24, 2022
 - I designed Entity Relation Diagram for our project with various tables and their relations.
