@@ -2,7 +2,8 @@
 - Project has been cloned successfully from the remote repository.
 
 ### Friday, January 28, 2022
--  While initializing the files issues have been resolved.
+-  Initialized the files 
+-  Issues have been resolved.
 
 ### Thursday, January 27, 2022
 - Designed Flowchart.
