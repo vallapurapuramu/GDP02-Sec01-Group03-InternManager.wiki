@@ -1,3 +1,11 @@
+### Monday, January 31, 2022
+- Successfully cloned the project from remote repository.
+### Friday, January 28, 2022
+- Resolved the issues while initializing the files.
+### Thursday, January 27, 2022
+- created ERD diagram.
+### Wednesday, January 26, 2022
+- implemented the api for get all majors. 
 ### Monday, January 24, 2022
 - Parallelly learning Vue Js and implementing the concepts.
 ### Monday, January 24, 2022
