@@ -1,3 +1,15 @@
+### Monday, January 31, 2022
+- Project has been cloned successfully from the remote repository.
+
+### Friday, January 28, 2022
+-  While initializing the files issues have been resolved.
+
+### Thursday, January 27, 2022
+- Designed Flowchart.
+
+### Wednesday, January 26, 2022
+- Implemented home API successfully.
+
 ### Monday, January 24, 2022
 - I started working on the Functional Requirements required for our project.
 
