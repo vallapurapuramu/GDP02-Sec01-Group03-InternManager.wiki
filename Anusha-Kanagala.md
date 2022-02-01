@@ -1,3 +1,15 @@
+### Monday, January31,2022
+- Project has been cloned successfully from the remote repository.
+
+### Friday, January 28,2022
+- Initialized the files and issues have been solved.
+
+### Thursday, January 27,2022
+- Written Functional Requirements.
+
+### Wednesday, January 26,2022
+- Added Student Data API successfully.
+
 ### Monday, January 24, 2022
 - I started learning Vue Js and Java.
 
