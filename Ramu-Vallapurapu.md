@@ -1,6 +1,6 @@
 ### Monday, Feb 02, 2022
 - added admin controller class in the project
-- developed "get admins" list API and tested successfully.
+- developed "get admins" list API and tested successfully https://github.com/vallapurapuramu/intermanager-backend/commit/671a3460db15c94f32c963c06fe8f990cbc91ff2.
 ### Monday, January 31, 2022
 - Published repository "https://github.com/vallapurapuramu/intermanager-backend" on git hub successfully.
 - created database in MySQL and implemented mappings in models
