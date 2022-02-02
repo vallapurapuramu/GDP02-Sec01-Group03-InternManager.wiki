@@ -1,3 +1,7 @@
+
+### Wednesday,February 2,2022
+- Modified the code in AdminController.js and route.js file from the backend.
+
 ### Monday, January 31, 2022
 - Project has been cloned successfully from the remote repository.
 
