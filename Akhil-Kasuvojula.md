@@ -1,3 +1,8 @@
+### Sunday,February 6, 2022
+- Modified route.js file and committed the changes and pushed into GitHub repository.
+
+### Friday,February 4,2022
+- Changes made in the studentController.js file
 
 ### Wednesday,February 2,2022
 - Modified the code in AdminController.js and route.js file from the backend.
