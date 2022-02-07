@@ -1,3 +1,7 @@
+### Sunday, February 6, 2022
+- Resolved merge confilct
+### Friday, February 4, 2022
+- Added IntershipData API 
 ### Monday, January 31, 2022
 - Successfully cloned the project from remote repository.
 ### Friday, January 28, 2022
