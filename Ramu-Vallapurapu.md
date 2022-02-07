@@ -1,3 +1,6 @@
+### Sunday, Feb 06, 2022
+- added "addInternshipApplication" API and pushed into GitHub successfully https://github.com/vallapurapuramu/intermanager-backend/commit/2f74499d5635b9583e07e8d729ec83f4b55611fb.
+- developed "getInternshipData" API and tested successfully https://github.com/vallapurapuramu/intermanager-backend/commit/d22f6f97ec392e6af70dad2650f5367b5d337b59.
 ### Monday, Feb 02, 2022
 - added admin controller class in the project
 - developed "get admins" list API and tested successfully https://github.com/vallapurapuramu/intermanager-backend/commit/671a3460db15c94f32c963c06fe8f990cbc91ff2.
