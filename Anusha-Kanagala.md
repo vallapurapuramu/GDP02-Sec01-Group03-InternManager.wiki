@@ -1,3 +1,9 @@
+### Sunday, February6,2022
+- Changes made in routes.js
+
+### Friday, February4,2022
+- Changes made in Student Controller.js
+
 ### Monday, January31,2022
 - Project has been cloned successfully from the remote repository.
 
