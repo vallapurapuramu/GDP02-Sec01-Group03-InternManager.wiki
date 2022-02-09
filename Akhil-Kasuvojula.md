@@ -1,3 +1,9 @@
+### Tuesday, February 8, 2022
+- Added get resume details in studentController.js file
+
+### Monday,February 7, 2022
+- Added get Personal details in the studentController.js file.
+
 ### Sunday,February 6, 2022
 - Modified route.js file and committed the changes and pushed into GitHub repository.
 
