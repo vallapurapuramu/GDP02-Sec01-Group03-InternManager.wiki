@@ -1,7 +1,7 @@
 ### Tuesday, February 8, 2022
-- added get faculty method in the faculty controller.js file
+- Added get faculty method in the faculty controller.js file
 ### Monday, February 7, 2022
-- added post comments in the faculty controller.js file
+- Added post comments in the faculty controller.js file
 ### Sunday, February 6, 2022
 - Resolved merge confilct
 ### Friday, February 4, 2022
