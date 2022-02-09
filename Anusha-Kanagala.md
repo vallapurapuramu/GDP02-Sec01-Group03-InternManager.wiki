@@ -1,3 +1,9 @@
+### Tuesday, February8,2022
+- Added Faculty details in FacultyController.js
+
+### Monday, February7,2022
+- Added get comment details in Facultycontroller.js
+
 ### Sunday, February6,2022
 - Changes made in routes.js
 
