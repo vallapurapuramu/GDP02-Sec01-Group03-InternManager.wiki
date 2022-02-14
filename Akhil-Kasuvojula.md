@@ -1,7 +1,7 @@
-### Friday, February 13, 2022
+### Sunday, February 13, 2022
 - Added dashboard Vue in UI
 
-### Thursday, February 11, 2022
+### Friday, February 11, 2022
 - Created a Merge branch 'master'
 
 ### Wednesday, February 9, 2022
