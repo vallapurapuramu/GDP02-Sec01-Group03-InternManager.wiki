@@ -1,3 +1,7 @@
+### Friday, February 11, 2022
+- Added and implemented dashboard vue in the views
+### Thursday, February 10, 2022
+- Added and implemented the home vue in the views.
 ### Tuesday, February 8, 2022
 - Added get faculty method in the faculty controller.js file
 ### Monday, February 7, 2022
