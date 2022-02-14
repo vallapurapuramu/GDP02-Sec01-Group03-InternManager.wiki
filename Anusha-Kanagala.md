@@ -1,3 +1,9 @@
+### Sunday, February 13,2022
+- Added Application vue and made commits 
+
+### Friday, February 11,2022
+- Added Login vue
+
 ### Tuesday, February8,2022
 - Added Faculty details in FacultyController.js
 
