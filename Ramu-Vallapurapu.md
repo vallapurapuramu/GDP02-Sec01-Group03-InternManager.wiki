@@ -1,3 +1,13 @@
+### Monday, Feb 13, 2022
+- developed "added navigation vue" https://github.com/vallapurapuramu/intermangaer-ui/commit/6d8bd1494dc684930e541526ff34dc7c54f6ece0.
+- developed "added Faculty vue" https://github.com/vallapurapuramu/intermangaer-ui/commit/639f6efa4025c81b53b670dc689f0c9d0f489f2b.
+### Thursday, Feb 10, 2022
+- Created project in git hub for frontend.
+- Created required folders in the UI project.
+### Tuesday, Feb 08, 2022
+- modified .env and done required changes to the code.
+- developed "added updateApplicationStatus API" and tested successfully https://github.com/vallapurapuramu/intermanager-backend/commit/f68208bd8327b0f89c60b8e786e7bde3c92f5847
+- developed "added updateInternshipAgreementAPI" API and tested successfully https://github.com/vallapurapuramu/intermanager-backend/commit/a829bbbe657d0d769131e55e22f90e55d7905392
 ### Sunday, Feb 06, 2022
 - added "addInternshipApplication" API and pushed into GitHub successfully https://github.com/vallapurapuramu/intermanager-backend/commit/2f74499d5635b9583e07e8d729ec83f4b55611fb.
 - developed "getInternshipData" API and tested successfully https://github.com/vallapurapuramu/intermanager-backend/commit/d22f6f97ec392e6af70dad2650f5367b5d337b59.
