@@ -1,3 +1,12 @@
+### Saturday, February 19, 2022
+-Added Header.vue file
+
+### Wednesday, February 16, 2022
+-Added InternshipAgreement.vue in student file
+
+### Monday, February 14, 2022
+-Added FacultyDashboard.vue in Faculty file 
+
 ### Sunday, February 13, 2022
 - Added dashboard Vue in UI
 
