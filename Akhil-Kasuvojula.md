@@ -1,5 +1,5 @@
 ### Saturday, February 19, 2022
--Added Header.vue file
+-Added Header.vue in semantic file
 
 ### Wednesday, February 16, 2022
 -Added InternshipAgreement.vue in student file
