@@ -1,10 +1,10 @@
-### Monday, February 14,2022
+### Friday, February 19,2022
 - Added Error404Page.vue in Components 
 
 ### Wednesday, February 16,2022
 - Added PErsonalInfo.vue in student
 
-### Friday, February 19,2022
+### Monday, February 14,2022 
 -   Added ApplicationStatus. vue in student
 
 ### Sunday, February 13,2022
