@@ -1,5 +1,6 @@
 ### Wednesday, March 16, 2022
 - added authentication https://github.com/vallapurapuramu/intermanager-backend/commit/526101d82b715733383d9c428da9f440c10c4f25
+- Evaluated other project
 
 ### Sunday, March 13, 2022
 - added register api https://github.com/vallapurapuramu/intermanager-backend/commit/4fb18aeba847522ec477d32859db9f7fbb9ca2b6
