@@ -1,3 +1,24 @@
+### Wednesday, March 30, 2022
+- Worked for testing of the project
+
+### Monday, March 21, 2022
+- Suggested requirements for the AuthController.js file
+
+### Wednesday, March 16, 2022
+- Modified changes in register API 
+
+### Wednesday, March 4, 2022
+- Created components in the footer.vue file
+
+### Wednesday, March 2, 2022
+- Created a merge branch and added a comment for every vue file.
+
+### Wednesday, February 23, 2022
+- Added comments to methods.
+
+### Monday, February 21, 2022
+- Added an Image for the error and also created a merge branch.
+
 ### Saturday, February 19, 2022
 -Added Header.vue in semantic file
 
