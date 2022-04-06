@@ -1,3 +1,9 @@
+### Friday, March 18,2022
+- added comments for methods
+
+### Saturday, February 20, 2022
+- Added 404.vue and logout.vue
+
 ### Friday, February 19,2022
 - Added Error404Page.vue in Components 
 
