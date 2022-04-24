@@ -1,3 +1,19 @@
+### Friday, March 18, 2022
+- added the vuese documentation to the Dashboard.
+### Wednesday, March 16, 2022
+- added the vuese documentation to the apply form edit.
+### Monday, March 14, 2022
+- Added the vuese documentation.
+### Friday, March 11, 2022
+- Started writing the documentation sites.
+### Tuesday, February 22, 2022
+- Added components/Map.vue
+### Tuesday, February 22, 2022
+- Created new Folder and implemented Utils/Loader.vue
+### Tuesday, February 22, 2022
+- Added and implemented to the Student/StudentDashboard.vue.
+### Sunday, February 20, 2022
+- Added and implemented the Faculty view to the Faculty vue.
 ### Friday, February 18, 2022
 - Added Map vue to the components.
 ### Friday, February 18, 2022
