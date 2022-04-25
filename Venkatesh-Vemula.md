@@ -1,5 +1,5 @@
 ### Friday, March 18, 2022
-- added the vuese documentation to the Dashboard.
+-added the vuese documentation to the Dashboard. https://github.com/vallapurapuramu/intermangaer-ui/commit/c09b21f3a9c464a70040c78c758ced5de7525c2b
 ### Wednesday, March 16, 2022
 - added the vuese documentation to the apply form edit.
 ### Monday, March 14, 2022
