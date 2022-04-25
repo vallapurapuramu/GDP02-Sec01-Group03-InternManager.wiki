@@ -59,7 +59,7 @@
 -  Issues have been resolved.
 
 ### Thursday, January 27, 2022
-- Designed Flowchart.
+- Designed Flowchart. https://github.com/vallapurapuramu/GDP02-Sec01-Group03-InternManager/blob/main/Flowchart.docx
 
 ### Wednesday, January 26, 2022
 - Implemented home API successfully. https://github.com/vallapurapuramu/intermanager-backend/commit/9fb66fb2046f4b380914a73d9e4a9c25bef9220d
